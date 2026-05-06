@@ -1,0 +1,8 @@
+# Arquivos compilados Java
+*.class
+
+# Arquivos de log (opcional)
+*.log
+
+# PDF do enunciado
+Exercícios_Pedra-Papel-Tesoura_Fase1_local.pdf
